@@ -110,7 +110,7 @@
    Finally, use the `prepare-pr` skill created in Commit 4.
 
    **Prompt:**
-
+   > Deploy to netlify (using github oauth) the before and after usage of agents.mdof the apps, and include their links in the PR. 
    > Use the `prepare-pr` skill to prepare a pull request for these changes.
    >
    > The PR should clearly tell the story of:
